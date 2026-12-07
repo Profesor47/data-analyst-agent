@@ -1,0 +1,309 @@
+{
+ "summary": {
+  "backend": "oracle",
+  "model": "oracle",
+  "effort": null,
+  "cases": 14,
+  "accuracy": 1.0,
+  "mean_turns": 2.857142857142857,
+  "tool_error_rate": 0.0,
+  "total_cost_usd": 0,
+  "wall_minutes": 6.0
+ },
+ "cases": [
+  {
+   "id": "macro_max_unemp",
+   "kind": "number",
+   "tags": [
+    "lookup"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 10.7,
+   "value": 10.7,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.35,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "macro_gdp_growth",
+   "kind": "number",
+   "tags": [
+    "transform"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 3.103225093886199,
+   "value": 3.103225093886199,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.14,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "macro_infl_unemp_corr",
+   "kind": "number",
+   "tags": [
+    "statistics"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 0.06501514156198906,
+   "value": 0.06501514156198906,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.25,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "macro_okun",
+   "kind": "number",
+   "tags": [
+    "modelling"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": -0.06713043237528254,
+   "value": -0.06713043237528254,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.25,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "macro_decade_inflation",
+   "kind": "text",
+   "tags": [
+    "multi-step"
+   ],
+   "correct": true,
+   "reason": "named the right item",
+   "expected": "1970s",
+   "value": null,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.22,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "macro_out_of_range",
+   "kind": "abstain",
+   "tags": [
+    "unanswerable"
+   ],
+   "correct": true,
+   "reason": "abstained",
+   "expected": null,
+   "value": null,
+   "status": "answered",
+   "turns": 2,
+   "tool_calls": 2,
+   "tool_errors": 0,
+   "seconds": 0.1,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "crime_top_state",
+   "kind": "text",
+   "tags": [
+    "lookup"
+   ],
+   "correct": true,
+   "reason": "named the right item",
+   "expected": "Nevada",
+   "value": null,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.09,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "crime_poverty_corr",
+   "kind": "number",
+   "tags": [
+    "statistics"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 0.36268324613128217,
+   "value": 0.36268324613128217,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.18,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "crime_hs_count",
+   "kind": "number",
+   "tags": [
+    "filter"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 22.0,
+   "value": 22.0,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.14,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "crime_income",
+   "kind": "abstain",
+   "tags": [
+    "unanswerable"
+   ],
+   "correct": true,
+   "reason": "abstained",
+   "expected": null,
+   "value": null,
+   "status": "answered",
+   "turns": 2,
+   "tool_calls": 2,
+   "tool_errors": 0,
+   "seconds": 0.14,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "fair_any_affair",
+   "kind": "number",
+   "tags": [
+    "filter"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 32.249450204209865,
+   "value": 32.249450204209865,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.09,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "fair_logit_or",
+   "kind": "number",
+   "tags": [
+    "modelling"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 0.49201444082777496,
+   "value": 0.49201444082777496,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.1,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "grunfeld_top_firm",
+   "kind": "text",
+   "tags": [
+    "aggregate"
+   ],
+   "correct": true,
+   "reason": "named the right item",
+   "expected": "General Motors",
+   "value": null,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.04,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  },
+  {
+   "id": "grunfeld_ge_corr",
+   "kind": "number",
+   "tags": [
+    "statistics"
+   ],
+   "correct": true,
+   "reason": "within tolerance (error 0)",
+   "expected": 0.31868824294376547,
+   "value": 0.31868824294376547,
+   "status": "answered",
+   "turns": 3,
+   "tool_calls": 3,
+   "tool_errors": 0,
+   "seconds": 0.04,
+   "cost_usd": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0
+  }
+ ]
+}
