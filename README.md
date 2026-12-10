@@ -84,7 +84,7 @@ PYTHONPATH=src python -m analyst.evaluate --backend oracle            # 14/14 ex
 
 ### Running the real agent
 
-The live evaluation calls the API and is billed, so it is not part of CI, and this repository does not yet include its results. To run it, sign in with `ant auth login` (or set `ANTHROPIC_API_KEY`), then:
+The live evaluation calls the API and is billed per token, so it runs on demand and not in CI. Set `ANTHROPIC_API_KEY` (or sign in with `ant auth login`), then:
 
 ```bash
 pip install -r requirements.txt
